@@ -1,0 +1,5 @@
+method,runtime_ms,n_clusters,noise_%,silhouette,davies_bouldin,calinski_harabasz,inertia
+k-means (ours),3.55,5,0.0,0.555,0.572,248.649,65.568
+k-means (sklearn),14.318,5,0.0,0.555,0.572,248.649,65.568
+hierarchical,1.049,5,0.0,0.554,0.578,244.41,
+dbscan,1.21,3,6.5,0.354,0.728,68.543,
